@@ -1,0 +1,31 @@
+
+[
+  {
+    "application_id": "APPLICATION-0001",
+    "role": "owner",
+    "status": "pending",
+    "submitted_date": "Submitted Date 1",
+    "reviewer_role": "recruiter"
+  },
+  {
+    "application_id": "APPLICATION-0002",
+    "role": "agent",
+    "status": "pending",
+    "submitted_date": "Submitted Date 2",
+    "reviewer_role": "viewer"
+  },
+  {
+    "application_id": "APPLICATION-0003",
+    "role": "owner",
+    "status": "pending",
+    "submitted_date": "Submitted Date 3",
+    "reviewer_role": "viewer"
+  },
+  {
+    "application_id": "APPLICATION-0004",
+    "role": "requester",
+    "status": "closed",
+    "submitted_date": "Submitted Date 4",
+    "reviewer_role": "recruiter"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "application_id": "APPLICATION-0001",
+    "role": "owner",
+    "status": "pending",
+    "submitted_date": "Submitted Date 1",
+    "reviewer_role": "recruiter"
+  },
+  {
+    "application_id": "APPLICATION-0002",
+    "role": "agent",
+    "status": "pending",
+    "submitted_date": "Submitted Date 2",
+    "reviewer_role": "viewer"
+  }
+]
